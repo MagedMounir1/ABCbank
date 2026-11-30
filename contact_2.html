@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Contact Us — Bank of Baghdad (Ankido Tech Demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-bar">
+  <strong>DEMONSTRATION ENVIRONMENT</strong> — Built by Ankido Tech to demonstrate Genesys Cloud CX.
+  Not affiliated with or endorsed by Bank of Baghdad. Do not enter real account or card details.
+</div>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <!-- To use the bank's own logo image, replace this block with:
+         <a href="index.html" class="logo"><img src="logo.png" alt="Bank of Baghdad" height="44"></a> -->
+    <a href="index.html" class="logo">
+      <span class="logo-ar">مصرف بغداد</span>
+      <span class="logo-en">Bank of Baghdad</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="credit-cards.html">Credit Cards</a>
+      <a href="repayment.html">Repayment</a>
+      <a href="contact.html" class="active">Contact Us</a>
+      <a href="#care" class="btn btn-primary">Customer Care</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">خدمة العملاء · Customer Care</span>
+    <h1>We're here, around the clock.</h1>
+    <p class="lead">
+      Lost card, a transaction you don't recognise, or a question about your statement —
+      reach us the way that suits you.
+    </p>
+  </div>
+</section>
+
+<section id="care">
+  <div class="wrap grid-2">
+    <div>
+      <div class="h-ar">قنوات التواصل</div>
+      <h2>Ways to reach us</h2>
+
+      <div class="contact-item">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a1 1 0 01-1 1A17 17 0 014 5a1 1 0 011-1z"/></svg></div>
+        <div>
+          <h4>Customer Care — inside Iraq</h4>
+          <p class="num">6210</p>
+          <p>Short code, available around the clock.</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 010 18 15 15 0 010-18z"/></svg></div>
+        <div>
+          <h4>Customer Care — from abroad</h4>
+          <p class="num">+964 771 777 2222</p>
+          <p>For calls from outside Iraq.</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+        <div>
+          <h4>Financial Inclusion</h4>
+          <p class="num">07739283002</p>
+          <p>Customer.Care@bankofbaghdad.com.iq</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg></div>
+        <div>
+          <h4>Branches &amp; Relationship Managers</h4>
+          <p>Any Bank of Baghdad branch, or your own Relationship Manager, for card
+             replacement, credit limit changes and mobile number updates.</p>
+        </div>
+      </div>
+
+      <div class="notice urgent">
+        <strong>Lost or stolen card?</strong> Call <span style="direction:ltr;unicode-bidi:isolate">6210</span>
+        immediately so the card can be blocked. Bank of Baghdad will never ask you for your
+        full card number, PIN, CVV or OTP — not by phone, SMS, email or chat.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="h-ar">أرسل استفساراً</div>
+      <h3 style="font-size:22px;margin-bottom:6px">Send an enquiry</h3>
+      <p style="margin-bottom:22px">
+        This form is part of a demonstration environment and is not monitored.
+        Please don't enter real personal or account details.
+      </p>
+      <form onsubmit="event.preventDefault();this.querySelector('.form-msg').hidden=false;">
+        <div class="form-row">
+          <div class="input-group">
+            <label for="fname">Full name</label>
+            <input type="text" id="fname" placeholder="Demo User">
+          </div>
+          <div class="input-group">
+            <label for="fphone">Mobile number</label>
+            <input type="tel" id="fphone" placeholder="07XX XXX XXXX">
+          </div>
+        </div>
+        <div class="input-group">
+          <label for="femail">Email</label>
+          <input type="email" id="femail" placeholder="demo@example.com">
+        </div>
+        <div class="input-group">
+          <label for="ftopic">What's this about?</label>
+          <select id="ftopic">
+            <option>Card balance or statement</option>
+            <option>Repayment ratio</option>
+            <option>Lost or stolen card</option>
+            <option>Dispute a transaction</option>
+            <option>Card replacement or renewal</option>
+            <option>Credit limit change</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label for="fmsg">Your message</label>
+          <textarea id="fmsg" placeholder="Tell us how we can help. Please don't include card numbers, PIN, CVV or OTP."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Send enquiry</button>
+        <div class="notice form-msg" hidden style="margin-top:16px">
+          This is a demonstration form — nothing was sent. For a real enquiry, call Customer Care on 6210.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section-soft">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="h-ar">قبل ما تتصل</div>
+      <h2>Before you call</h2>
+      <p>Having these ready makes the call much shorter.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>For verification</h3>
+        <p>Your registered mobile number and the last four digits of your card. Never your full card number, PIN, CVV or OTP.</p>
+      </div>
+      <div class="card">
+        <h3>For a dispute</h3>
+        <p>The merchant name, the transaction amount, and the date it was carried out.</p>
+      </div>
+      <div class="card">
+        <h3>For a statement question</h3>
+        <p>The statement month in question — cycles close on the 15th of each month.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-mark">
+        <div class="logo-ar">مصرف بغداد</div>
+        <div class="logo-en">Bank of Baghdad</div>
+        <p>Credit card information portal — demonstration environment.</p>
+      </div>
+      <div>
+        <h5>Cards</h5>
+        <ul>
+          <li><a href="credit-cards.html">Credit Cards</a></li>
+          <li><a href="repayment.html">Repayment</a></li>
+          <li><a href="credit-cards.html#security">Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">Report a lost card</a></li>
+          <li><a href="contact.html">Dispute a transaction</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Customer Care</h5>
+        <ul>
+          <li>6210</li>
+          <li style="direction:ltr;unicode-bidi:isolate">+964 771 777 2222</li>
+          <li>Customer.Care@bankofbaghdad.com.iq</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <span>Demonstration site built by Ankido Tech on Genesys Cloud CX. All data shown is fictional.</span>
+      <span>Not affiliated with Bank of Baghdad.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="text/javascript" charset="utf-8">
+  (function (g, e, n, es, ys) {
+    g['_genesysJs'] = e;
+    g[e] = g[e] || function () { (g[e].q = g[e].q || []).push(arguments) };
+    g[e].t = 1 * new Date(); g[e].c = es;
+    ys = document.createElement('script'); ys.async = 1; ys.src = n; ys.charset = 'utf-8'; document.head.appendChild(ys);
+  })(window, 'Genesys', 'https://apps.mypurecloud.de/genesys-bootstrap/genesys.min.js', {
+    environment: 'prod-euc1',
+    deploymentId: '817cc12f-3714-4eee-8be5-17d5c788dd22'
+  });
+</script>
+
+</body>
+</html>
